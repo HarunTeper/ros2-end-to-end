@@ -32,7 +32,7 @@ This document is organized as follows:
 
 ## How to use VM
 
-- Please download the [zip file](https://tu-dortmund.sciebo.de/s/Po3B0vSe3UGjEEV), which contains the virtual disk and the machine description. The credential is: ros2end2end/rtss2022
+- Please download the [zip file](https://doi.org/10.5281/zenodo.24755015), which contains the virtual disk and the machine description. The credential is: ros2end2end/rtss2022
 - The source code is deployed on the desktop already. Some common software are installed accordingly, e.g., vscode, git.
 - Please follow the above description to test out the provided analyses.
 - Please note that the scripts are for reproducing the results on the paper.
